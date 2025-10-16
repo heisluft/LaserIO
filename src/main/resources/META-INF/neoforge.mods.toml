@@ -10,11 +10,9 @@ version="${mod_version}"
 displayName="${mod_name}"
 displayURL="https://github.com/Direwolf20-MC/LaserIO"
 #logoFile="examplemod.png"
-credits="Direwolf20, ErrorMikey, CPW and the entire neoforge team."
-authors="Direwolf20, ErrorMikey"
-description='''
-    Can't have DireWire without Wire!
-'''
+credits="${mod_authors}, CPW and the entire neoforge team."
+authors="${mod_authors}"
+description="${mod_description}"
 
 # A dependency - use the . to indicate dependency for a specific modid. Dependencies are optional.
 [[dependencies.laserio]] #optional
@@ -31,7 +29,7 @@ description='''
     versionRange="${minecraft_version_range}"
     ordering="NONE"
     side="BOTH"
-[[dependencies.laserio]] #optional
+[[dependencies.${mod_id}]] #optional
     modId="mekanism" #mandatory
     type="optional" #mandatory
 versionRange = "[10.7,)"
